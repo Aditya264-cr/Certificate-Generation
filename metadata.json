@@ -1,0 +1,6 @@
+{
+  "name": "Certificate Generator",
+  "description": "Generate, validate, and manage professional event certificates of participation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
